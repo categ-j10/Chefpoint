@@ -1,0 +1,1027 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+body{
+
+    background:#16261C;
+    color:#F5F5F0;
+    overflow-x:hidden;
+
+}
+
+
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+
+.navbar{
+
+    width:100%;
+    height:90px;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 6%;
+
+    background:rgba(22,38,28,0.95);
+
+    backdrop-filter:blur(10px);
+
+    z-index:1000;
+
+}
+
+
+
+/* ===========================
+   LOGO
+=========================== */
+
+
+.logo{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+
+.logo img{
+
+    width:170px;
+    height:170px;
+
+    object-fit:contain;
+
+}
+
+
+
+
+
+/* ===========================
+   NAVIGATION LINKS
+=========================== */
+
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+    list-style:none;
+
+}
+
+
+.left-links{
+
+    margin-right:auto;
+
+}
+
+
+.right-links{
+
+    margin-left:auto;
+
+}
+
+
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    transition:0.3s;
+
+}
+
+
+
+.nav-links a:hover{
+
+    color:#D4AF37;
+
+}
+
+
+
+
+
+/* ===========================
+   WHATSAPP & CALL BUTTONS
+=========================== */
+
+
+.nav-whatsapp{
+
+    background:#25D366;
+
+    color:white !important;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+}
+
+
+.nav-call{
+
+    background:#D4AF37;
+
+    color:#16261C !important;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+}
+
+
+
+
+/* ===========================
+   HAMBURGER BUTTON
+=========================== */
+
+
+.menu-btn{
+
+    display:none;
+
+    font-size:30px;
+
+    color:#D4AF37;
+
+    cursor:pointer;
+
+    z-index:2000;
+
+}
+
+
+
+
+/* ===========================
+   MOBILE MENU
+=========================== */
+
+
+.mobile-menu{
+
+    display:none;
+
+}
+
+
+
+
+
+/* ==========================
+        HERO SECTION
+========================== */
+
+.hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+/* ==========================
+      BACKGROUND VIDEO
+========================== */
+
+.hero-video{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-2;
+
+}
+
+/* ==========================
+       DARK OVERLAY
+========================== */
+
+.hero-overlay{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,0.50);
+
+    z-index:-1;
+
+}
+
+/* ==========================
+       HERO CONTENT
+========================== */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:800px;
+
+    padding:20px;
+
+    color:#FFFFFF;
+
+}
+
+/* Main Heading */
+
+.hero-content h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    color:#FFFFFF;
+
+    text-shadow:0 4px 15px rgba(0,0,0,0.5);
+
+}
+
+/* Subtitle */
+
+.hero-content p{
+
+    font-size:22px;
+
+    margin-bottom:35px;
+
+    color:#F5F5F0;
+
+    text-shadow:0 2px 10px rgba(0,0,0,0.4);
+
+}
+
+/* Button */
+
+.btn{
+
+    display:inline-block;
+
+    background:#D4AF37;
+
+    color:#16261C;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+.btn:hover{
+
+    background:#4CAF50;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================
+      MOBILE RESPONSIVE
+========================== */
+
+@media (max-width:768px){
+
+    .hero{
+
+        height:100vh;
+
+    }
+
+    .hero-content{
+
+        padding:20px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:38px;
+
+    }
+
+    .hero-content p{
+
+        font-size:18px;
+
+    }
+
+    .btn{
+
+        padding:12px 28px;
+
+        font-size:16px;
+
+    }
+
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+
+section{
+
+    padding:90px 8%;
+
+}
+
+
+section h2{
+
+    text-align:center;
+
+    color:#D4AF37;
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+/* ===========================
+   ABOUT
+=========================== */
+
+
+.about p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* ===========================
+   CARDS
+=========================== */
+
+
+.cards{
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+
+}
+
+
+
+.card{
+
+
+    background:#234B36;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+
+}
+
+
+
+.card img{
+
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+
+}
+
+
+
+.card h3,
+.card p{
+
+
+    margin:20px;
+
+
+}
+
+
+
+
+
+/* ===========================
+   MENU
+=========================== */
+
+
+.menu{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+.menu-item{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    background:#234B36;
+
+    padding:20px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+
+}
+
+
+
+.menu-item span{
+
+    color:#D4AF37;
+
+}
+
+
+
+
+
+/* ===========================
+   CONTACT
+=========================== */
+
+
+.contact{
+
+    text-align:center;
+
+}
+
+
+
+.call-btn,
+.whatsapp-btn{
+
+
+    display:inline-block;
+
+    margin:10px;
+
+    padding:15px 30px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+
+.call-btn{
+
+    background:#D4AF37;
+
+    color:#16261C;
+
+}
+
+
+
+.whatsapp-btn{
+
+    background:#25D366;
+
+    color:white;
+
+}
+
+
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+
+footer{
+
+
+    background:#111;
+
+    text-align:center;
+
+    padding:25px;
+
+
+}
+
+
+
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+
+@media(max-width:768px){
+
+
+
+.navbar{
+
+    height:90px;
+
+    padding:0 20px;
+
+}
+
+
+
+.menu-btn{
+
+    display:block;
+
+}
+
+
+
+
+.left-links,
+.right-links{
+
+    display:none;
+
+}
+
+
+
+
+
+.logo img{
+
+
+    width:75px;
+
+    height:75px;
+
+
+}
+
+
+
+
+
+
+.mobile-menu{
+
+
+    position:fixed;
+
+
+    top:90px;
+
+
+    left:-100%;
+
+
+    width:100%;
+
+
+    height:calc(100vh - 90px);
+
+
+    background:#16261C;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    align-items:center;
+
+
+    gap:30px;
+
+
+    padding-top:40px;
+
+
+    list-style:none;
+
+
+    transition:0.4s;
+
+
+}
+
+
+
+.mobile-menu.active{
+
+
+    left:0;
+
+
+}
+
+
+
+
+
+.mobile-menu a{
+
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+
+}
+
+
+
+
+
+.hero-content h1{
+
+
+    font-size:40px;
+
+
+}
+
+
+
+.hero-content p{
+
+
+    font-size:18px;
+
+
+}
+
+
+
+section{
+
+
+    padding:70px 5%;
+
+
+}
+
+
+
+}
+
+/* ===========================
+   MODERN MENU SECTION
+=========================== */
+
+.menu{
+
+    max-width:1200px;
+    margin:auto;
+
+}
+
+.menu-subtitle{
+
+    text-align:center;
+    color:#d8d8d8;
+    margin-top:-20px;
+    margin-bottom:40px;
+    font-size:18px;
+
+}
+
+
+/* Category Navigation */
+
+.menu-nav{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+
+    margin-bottom:50px;
+
+}
+
+.menu-nav a{
+
+    text-decoration:none;
+    color:white;
+
+    background:#234B36;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.menu-nav a:hover{
+
+    background:#D4AF37;
+    color:#16261C;
+
+}
+
+
+/* Category Card */
+
+.menu-category{
+
+    background:#234B36;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:50px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.menu-category h3{
+
+    text-align:center;
+
+    color:#D4AF37;
+
+    font-size:32px;
+
+    margin:30px 0;
+
+}
+
+
+/* Featured Image */
+
+.menu-category img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+}
+
+
+/* Individual Menu Items */
+
+.menu-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 30px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+}
+
+.menu-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.menu-item:hover{
+
+    background:#2F6649;
+
+}
+
+.menu-item span:first-child{
+
+    font-size:20px;
+    font-weight:500;
+
+}
+
+.menu-item span:last-child{
+
+    color:#D4AF37;
+    font-size:20px;
+    font-weight:700;
+
+}
+
+
+/* ===========================
+   MOBILE MENU SECTION
+=========================== */
+
+@media(max-width:768px){
+
+.menu-nav{
+
+    gap:10px;
+
+}
+
+.menu-nav a{
+
+    font-size:14px;
+
+    padding:10px 18px;
+
+}
+
+.menu-category img{
+
+    height:220px;
+
+}
+
+.menu-category h3{
+
+    font-size:26px;
+
+}
+
+.menu-item{
+
+    padding:16px 20px;
+
+}
+
+.menu-item span{
+
+    font-size:16px;
+
+}
+
+}
+
+/* Main Course Category Headings */
+
+.menu-item span strong{
+
+    color:#D4AF37;
+
+    font-size:22px;
+
+    letter-spacing:2px;
+
+}
+
+.menu-item:has(span strong){
+
+    background:#1A3527;
+
+    justify-content:center;
+
+    font-weight:bold;
+
+    border-top:2px solid #D4AF37;
+
+    border-bottom:2px solid #D4AF37;
+
+}
+
+.menu-item:has(span strong) span:last-child{
+
+    display:none;
+
+}
